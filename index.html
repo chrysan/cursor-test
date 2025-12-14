@@ -8,6 +8,9 @@
 </head>
 <body>
   <h1>贪吃蛇</h1>
+  <p class="subtitle">
+    方向键 / WASD 控制，空格暂停；手机可用下方方向按钮
+  </p>
   <div class="game-wrapper">
     <canvas id="game" width="400" height="400"></canvas>
 
@@ -23,8 +26,15 @@
   </div>
 
   <div class="info">
-    <span id="score">得分: 0</span>
-    <button id="restart">重新开始</button>
+    <div class="stats">
+      <span id="score">得分: 0</span>
+      <span id="best">最高分: 0</span>
+      <span id="status" aria-live="polite">状态: 准备开始</span>
+    </div>
+    <div class="actions">
+      <button id="pause" type="button">暂停</button>
+      <button id="restart" type="button">重新开始</button>
+    </div>
   </div>
 
   <script src="app.js"></script>
